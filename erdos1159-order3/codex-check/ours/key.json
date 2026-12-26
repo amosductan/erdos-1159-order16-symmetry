@@ -1,0 +1,217 @@
+{
+ "inst01": {
+  "plane": "D0",
+  "type": "#26",
+  "kind": "control"
+ },
+ "inst02": {
+  "plane": "dT6",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst03": {
+  "plane": "T6",
+  "type": "#4",
+  "kind": "open"
+ },
+ "inst04": {
+  "plane": "T2",
+  "type": "#13",
+  "kind": "control"
+ },
+ "inst05": {
+  "plane": "T1",
+  "type": "#19",
+  "kind": "open"
+ },
+ "inst06": {
+  "plane": "dD2",
+  "type": "#5",
+  "kind": "open"
+ },
+ "inst07": {
+  "plane": "dT6",
+  "type": "#34",
+  "kind": "open"
+ },
+ "inst08": {
+  "plane": "D3",
+  "type": "#0",
+  "kind": "open"
+ },
+ "inst09": {
+  "plane": "T3",
+  "type": "#38",
+  "kind": "open"
+ },
+ "inst10": {
+  "plane": "D1",
+  "type": "#14",
+  "kind": "open"
+ },
+ "inst11": {
+  "plane": "dD1",
+  "type": "#15",
+  "kind": "open"
+ },
+ "inst12": {
+  "plane": "dT5",
+  "type": "#4",
+  "kind": "open"
+ },
+ "inst13": {
+  "plane": "dT3",
+  "type": "#8",
+  "kind": "open"
+ },
+ "inst14": {
+  "plane": "T1",
+  "type": "#12",
+  "kind": "open"
+ },
+ "inst15": {
+  "plane": "D3",
+  "type": "#24",
+  "kind": "open"
+ },
+ "inst16": {
+  "plane": "T7",
+  "type": "#8",
+  "kind": "control"
+ },
+ "inst17": {
+  "plane": "dT4",
+  "type": "#22",
+  "kind": "open"
+ },
+ "inst18": {
+  "plane": "D1",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst19": {
+  "plane": "D1",
+  "type": "#15",
+  "kind": "open"
+ },
+ "inst20": {
+  "plane": "T5",
+  "type": "#34",
+  "kind": "open"
+ },
+ "inst21": {
+  "plane": "T3",
+  "type": "#36",
+  "kind": "open"
+ },
+ "inst22": {
+  "plane": "T4",
+  "type": "#22",
+  "kind": "open"
+ },
+ "inst23": {
+  "plane": "T6",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst24": {
+  "plane": "dT5",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst25": {
+  "plane": "T3",
+  "type": "#8",
+  "kind": "open"
+ },
+ "inst26": {
+  "plane": "T6",
+  "type": "#34",
+  "kind": "open"
+ },
+ "inst27": {
+  "plane": "T5",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst28": {
+  "plane": "dT4",
+  "type": "#27",
+  "kind": "open"
+ },
+ "inst29": {
+  "plane": "D2",
+  "type": "#5",
+  "kind": "open"
+ },
+ "inst30": {
+  "plane": "T5",
+  "type": "#4",
+  "kind": "open"
+ },
+ "inst31": {
+  "plane": "D3",
+  "type": "#14",
+  "kind": "open"
+ },
+ "inst32": {
+  "plane": "dT3",
+  "type": "#36",
+  "kind": "open"
+ },
+ "inst33": {
+  "plane": "T4",
+  "type": "#10",
+  "kind": "open"
+ },
+ "inst34": {
+  "plane": "D3",
+  "type": "#25",
+  "kind": "open"
+ },
+ "inst35": {
+  "plane": "dT3",
+  "type": "#38",
+  "kind": "open"
+ },
+ "inst36": {
+  "plane": "T1",
+  "type": "#21",
+  "kind": "open"
+ },
+ "inst37": {
+  "plane": "dD1",
+  "type": "#14",
+  "kind": "open"
+ },
+ "inst38": {
+  "plane": "T1",
+  "type": "#13",
+  "kind": "open"
+ },
+ "inst39": {
+  "plane": "dT5",
+  "type": "#34",
+  "kind": "open"
+ },
+ "inst40": {
+  "plane": "dT4",
+  "type": "#10",
+  "kind": "open"
+ },
+ "inst41": {
+  "plane": "dD1",
+  "type": "#9",
+  "kind": "open"
+ },
+ "inst42": {
+  "plane": "dT6",
+  "type": "#4",
+  "kind": "open"
+ },
+ "inst43": {
+  "plane": "T4",
+  "type": "#27",
+  "kind": "open"
+ }
+}

@@ -1,0 +1,22 @@
+T3 0 unknowns 145 symmetry 6144 3 s
+   D=95 probes 122 est cases 1.98e+04 cpu-hours 1.12 (se 0.37) timeouts 0/109 median 0.98s
+T3 1 unknowns 145 symmetry 2560 1 s
+   D=95 probes 60 est cases 9.48e+04 cpu-hours 3.52 (se 2.3) timeouts 2/60 median 0.55s
+T5 0 unknowns 145 symmetry 768 2 s
+   D=95 probes 71 est cases 1.53e+05 cpu-hours 10.5 (se 6) timeouts 0/71 median 0.43s
+T5 1 unknowns 145 symmetry 3072 1 s
+   D=95 probes 61 est cases 7.84e+04 cpu-hours 5.41 (se 3.6) timeouts 2/60 median 0.30s
+T5 2 unknowns 145 symmetry 3072 1 s
+   D=95 probes 69 est cases 2.54e+05 cpu-hours 59 (se 57) timeouts 0/66 median 0.45s
+T4 0 unknowns 145 symmetry 256 2 s
+   D=95 probes 165 est cases 5.66e+05 cpu-hours 41.3 (se 18) timeouts 0/165 median 0.26s
+T4 1 unknowns 145 symmetry 1024 1 s
+   D=95 probes 59 est cases 1.05e+05 cpu-hours 11.5 (se 5.9) timeouts 0/59 median 0.58s
+T4 2 unknowns 145 symmetry 3072 1 s
+   D=95 probes 83 est cases 1.56e+04 cpu-hours 1.25 (se 0.42) timeouts 0/83 median 0.55s
+D3 16 unknowns 145 symmetry 384 11 s
+   D=95 probes 190 est cases 6.72e+04 cpu-hours 5.96 (se 2.5) timeouts 0/167 median 0.12s
+D3 17 unknowns 147 symmetry 384 8 s
+   D=95 probes 79 est cases 3.31e+05 cpu-hours 305 (se 2.4e+02) timeouts 0/59 median 0.44s
+D3 22 unknowns 145 symmetry 1536 8 s
+   D=95 probes 138 est cases 3.28e+05 cpu-hours 33.4 (se 28) timeouts 0/101 median 0.22s

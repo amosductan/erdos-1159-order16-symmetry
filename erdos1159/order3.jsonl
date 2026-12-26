@@ -1,0 +1,43 @@
+{"plane": "T3", "type": "#38", "unknowns": 103, "leftover_symmetry": 1200, "refuted": 91, "contradictory": 14, "resplit": 0, "seconds": 37, "verdict": "UNSAT"}
+{"plane": "T4", "type": "#27", "unknowns": 103, "leftover_symmetry": 1920, "refuted": 125, "contradictory": 15, "resplit": 0, "seconds": 35, "verdict": "UNSAT"}
+{"plane": "T5", "type": "#4", "unknowns": 105, "leftover_symmetry": 192, "refuted": 304, "contradictory": 16, "resplit": 0, "seconds": 167, "verdict": "UNSAT"}
+{"plane": "T7", "type": "#8", "unknowns": 105, "leftover_symmetry": 144, "refuted": 432, "contradictory": 0, "resplit": 0, "seconds": 198, "verdict": "SAT", "set": [4, 8, 12, 23, 27, 31, 37, 41, 45, 50, 79, 93, 108, 120, 121, 123, 135, 149, 164, 188, 189, 191, 203, 217, 232, 244, 245, 247, 256, 268, 269], "lines": {"1": 170, "2": 12, "3": 31, "4": 60}}
+{"plane": "T1", "type": "#13", "unknowns": 105, "leftover_symmetry": 384, "refuted": 334, "contradictory": 14, "resplit": 0, "seconds": 175, "verdict": "UNSAT"}
+{"plane": "D0", "type": "#26", "unknowns": 105, "leftover_symmetry": 288, "refuted": 370, "contradictory": 0, "resplit": 0, "seconds": 179, "verdict": "SAT", "set": [5, 6, 7, 32, 41, 42, 43, 48, 61, 62, 63, 79, 86, 90, 94, 103, 123, 142, 149, 153, 157, 166, 186, 205, 215, 219, 223, 229, 249, 256, 260, 268], "lines": {"1": 160, "2": 22, "3": 24, "4": 67}}
+{"plane": "T3", "type": "#8", "unknowns": 105, "leftover_symmetry": 960, "refuted": 328, "contradictory": 2, "resplit": 0, "seconds": 120, "verdict": "UNSAT"}
+{"plane": "T2", "type": "#13", "unknowns": 95, "leftover_symmetry": 72, "refuted": 88, "contradictory": 0, "resplit": 10, "seconds": 309, "verdict": "SAT", "set": [0, 5, 11, 14, 29, 42, 55, 70, 87, 89, 90, 95, 110, 117, 137, 149, 171, 182, 186, 189, 191, 207, 222, 230, 231, 233, 237, 251, 265, 272], "lines": {"1": 180, "2": 3, "3": 36, "4": 54}}
+{"plane": "dT3", "type": "#8", "unknowns": 105, "leftover_symmetry": 960, "refuted": 148, "contradictory": 5, "resplit": 0, "seconds": 121, "verdict": "UNSAT"}
+{"plane": "dT3", "type": "#38", "unknowns": 103, "leftover_symmetry": 1200, "refuted": 79, "contradictory": 8, "resplit": 0, "seconds": 48, "verdict": "UNSAT"}
+{"plane": "T3", "type": "#36", "unknowns": 95, "leftover_symmetry": 120, "refuted": 114, "contradictory": 4, "resplit": 12, "seconds": 326, "verdict": "UNSAT"}
+{"plane": "dT3", "type": "#36", "unknowns": 95, "leftover_symmetry": 120, "refuted": 107, "contradictory": 4, "resplit": 10, "seconds": 304, "verdict": "UNSAT"}
+{"plane": "T1", "type": "#12", "unknowns": 95, "leftover_symmetry": 24, "refuted": 191, "contradictory": 19, "resplit": 29, "seconds": 703, "verdict": "UNSAT"}
+{"plane": "T1", "type": "#21", "unknowns": 95, "leftover_symmetry": 24, "refuted": 207, "contradictory": 17, "resplit": 38, "seconds": 846, "verdict": "UNSAT"}
+{"plane": "T4", "type": "#10", "unknowns": 97, "leftover_symmetry": 12, "refuted": 141, "contradictory": 14, "resplit": 12, "seconds": 414, "verdict": "UNSAT"}
+{"plane": "dT4", "type": "#27", "unknowns": 103, "leftover_symmetry": 1920, "refuted": 141, "contradictory": 15, "resplit": 0, "seconds": 52, "verdict": "UNSAT"}
+{"plane": "T5", "type": "#34", "unknowns": 101, "leftover_symmetry": 336, "refuted": 110, "contradictory": 15, "resplit": 0, "seconds": 45, "verdict": "UNSAT"}
+{"plane": "T1", "type": "#19", "unknowns": 95, "leftover_symmetry": 24, "refuted": 218, "contradictory": 18, "resplit": 46, "seconds": 948, "verdict": "UNSAT"}
+{"plane": "dT4", "type": "#10", "unknowns": 97, "leftover_symmetry": 12, "refuted": 145, "contradictory": 13, "resplit": 15, "seconds": 451, "verdict": "UNSAT"}
+{"plane": "dT5", "type": "#4", "unknowns": 105, "leftover_symmetry": 192, "refuted": 252, "contradictory": 25, "resplit": 0, "seconds": 160, "verdict": "UNSAT"}
+{"plane": "dT5", "type": "#34", "unknowns": 101, "leftover_symmetry": 336, "refuted": 115, "contradictory": 21, "resplit": 0, "seconds": 45, "verdict": "UNSAT"}
+{"plane": "T4", "type": "#22", "unknowns": 95, "leftover_symmetry": 24, "refuted": 210, "contradictory": 21, "resplit": 31, "seconds": 735, "verdict": "UNSAT"}
+{"plane": "T6", "type": "#34", "unknowns": 101, "leftover_symmetry": 336, "refuted": 105, "contradictory": 26, "resplit": 0, "seconds": 44, "verdict": "UNSAT"}
+{"plane": "T6", "type": "#4", "unknowns": 105, "leftover_symmetry": 192, "refuted": 291, "contradictory": 20, "resplit": 0, "seconds": 187, "verdict": "UNSAT"}
+{"plane": "dT4", "type": "#22", "unknowns": 95, "leftover_symmetry": 24, "refuted": 208, "contradictory": 18, "resplit": 27, "seconds": 667, "verdict": "UNSAT"}
+{"plane": "dT6", "type": "#34", "unknowns": 101, "leftover_symmetry": 336, "refuted": 102, "contradictory": 22, "resplit": 0, "seconds": 48, "verdict": "UNSAT"}
+{"plane": "dT6", "type": "#4", "unknowns": 105, "leftover_symmetry": 192, "refuted": 249, "contradictory": 22, "resplit": 0, "seconds": 181, "verdict": "UNSAT"}
+{"plane": "T5", "type": "#9", "unknowns": 95, "leftover_symmetry": 24, "refuted": 208, "contradictory": 20, "resplit": 31, "seconds": 743, "verdict": "UNSAT"}
+{"plane": "D1", "type": "#14", "unknowns": 101, "leftover_symmetry": 48, "refuted": 179, "contradictory": 21, "resplit": 0, "seconds": 159, "verdict": "UNSAT"}
+{"plane": "dT5", "type": "#9", "unknowns": 95, "leftover_symmetry": 24, "refuted": 210, "contradictory": 16, "resplit": 30, "seconds": 700, "verdict": "UNSAT"}
+{"plane": "dD1", "type": "#14", "unknowns": 101, "leftover_symmetry": 48, "refuted": 178, "contradictory": 18, "resplit": 0, "seconds": 191, "verdict": "UNSAT"}
+{"plane": "T6", "type": "#9", "unknowns": 95, "leftover_symmetry": 24, "refuted": 215, "contradictory": 12, "resplit": 34, "seconds": 781, "verdict": "UNSAT"}
+{"plane": "dT6", "type": "#9", "unknowns": 95, "leftover_symmetry": 24, "refuted": 232, "contradictory": 18, "resplit": 46, "seconds": 1007, "verdict": "UNSAT"}
+{"plane": "D1", "type": "#9", "unknowns": 105, "leftover_symmetry": 12, "refuted": 1183, "contradictory": 6, "resplit": 26, "seconds": 1536, "verdict": "UNSAT"}
+{"plane": "D1", "type": "#15", "unknowns": 95, "leftover_symmetry": 24, "refuted": 251, "contradictory": 9, "resplit": 74, "seconds": 1492, "verdict": "UNSAT"}
+{"plane": "D3", "type": "#0", "unknowns": 105, "leftover_symmetry": 48, "refuted": 1059, "contradictory": 7, "resplit": 11, "seconds": 1316, "verdict": "UNSAT"}
+{"plane": "dD1", "type": "#9", "unknowns": 105, "leftover_symmetry": 12, "refuted": 915, "contradictory": 14, "resplit": 20, "seconds": 1586, "verdict": "UNSAT"}
+{"plane": "dD1", "type": "#15", "unknowns": 95, "leftover_symmetry": 24, "refuted": 245, "contradictory": 22, "resplit": 68, "seconds": 1396, "verdict": "UNSAT"}
+{"plane": "D3", "type": "#25", "unknowns": 103, "leftover_symmetry": 192, "refuted": 225, "contradictory": 15, "resplit": 0, "seconds": 127, "verdict": "UNSAT"}
+{"plane": "D3", "type": "#14", "unknowns": 105, "leftover_symmetry": 48, "refuted": 930, "contradictory": 5, "resplit": 6, "seconds": 1097, "verdict": "UNSAT"}
+{"plane": "D3", "type": "#24", "unknowns": 95, "leftover_symmetry": 12, "refuted": 88, "contradictory": 6, "resplit": 34, "seconds": 763, "verdict": "UNSAT"}
+{"plane": "dD2", "type": "#5", "unknowns": 105, "leftover_symmetry": 20, "refuted": 887, "contradictory": 3, "resplit": 6, "seconds": 796, "verdict": "UNSAT"}
+{"plane": "D2", "type": "#5", "unknowns": 105, "leftover_symmetry": 20, "refuted": 982, "contradictory": 3, "resplit": 3, "seconds": 847, "verdict": "UNSAT"}

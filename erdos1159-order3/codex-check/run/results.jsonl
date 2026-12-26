@@ -1,0 +1,43 @@
+{"instance": "inst01", "answer": "YES", "cases": 9, "searched": 1, "nodes": 102459, "orbits": 105, "rows": 105, "set": [0, 16, 32, 48, 70, 75, 77, 101, 106, 111, 119, 121, 126, 133, 138, 143, 167, 169, 174, 182, 187, 189, 199, 201, 206, 230, 235, 237, 245, 250, 255, 256], "seconds": 9.120464}
+{"instance": "inst04", "answer": "YES", "cases": 7, "searched": 1, "nodes": 3236511, "orbits": 95, "rows": 95, "set": [0, 6, 9, 15, 21, 46, 59, 71, 86, 101, 106, 107, 109, 127, 138, 151, 155, 157, 158, 166, 185, 205, 217, 239, 245, 247, 250, 254, 257, 269, 272], "seconds": 12.629141}
+{"instance": "inst02", "answer": "NO", "cases": 7, "searched": 7, "nodes": 62749340, "orbits": 95, "rows": 95, "seconds": 39.399583}
+{"instance": "inst05", "answer": "NO", "cases": 7, "searched": 7, "nodes": 67709724, "orbits": 95, "rows": 95, "seconds": 46.052458}
+{"instance": "inst07", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69574664, "orbits": 101, "rows": 101, "seconds": 45.979897}
+{"instance": "inst03", "answer": "NO", "cases": 9, "searched": 9, "nodes": 278007425, "orbits": 105, "rows": 105, "seconds": 124.549473}
+{"instance": "inst06", "answer": "NO", "cases": 9, "searched": 9, "nodes": 283324799, "orbits": 105, "rows": 105, "seconds": 100.491122}
+{"instance": "inst09", "answer": "NO", "cases": 7, "searched": 7, "nodes": 77234345, "orbits": 103, "rows": 103, "seconds": 16.745123}
+{"instance": "inst11", "answer": "NO", "cases": 7, "searched": 7, "nodes": 63467904, "orbits": 95, "rows": 95, "seconds": 36.809099}
+{"instance": "inst10", "answer": "NO", "cases": 7, "searched": 7, "nodes": 68994366, "orbits": 101, "rows": 101, "seconds": 37.019783}
+{"instance": "inst08", "answer": "NO", "cases": 9, "searched": 9, "nodes": 276950950, "orbits": 105, "rows": 105, "seconds": 89.032955}
+{"instance": "inst14", "answer": "NO", "cases": 7, "searched": 7, "nodes": 64613195, "orbits": 95, "rows": 95, "seconds": 34.351864}
+{"instance": "inst15", "answer": "NO", "cases": 7, "searched": 7, "nodes": 63254753, "orbits": 95, "rows": 95, "seconds": 24.618702}
+{"instance": "inst12", "answer": "NO", "cases": 9, "searched": 9, "nodes": 277493310, "orbits": 105, "rows": 105, "seconds": 97.289331}
+{"instance": "inst13", "answer": "NO", "cases": 9, "searched": 9, "nodes": 280186888, "orbits": 105, "rows": 105, "seconds": 97.944761}
+{"instance": "inst16", "answer": "YES", "cases": 9, "searched": 1, "nodes": 24376697, "orbits": 105, "rows": 105, "set": [0, 16, 23, 27, 31, 32, 37, 41, 45, 54, 58, 62, 73, 74, 75, 94, 111, 125, 141, 142, 143, 150, 167, 181, 197, 198, 199, 218, 235, 249, 268, 269], "seconds": 19.657728}
+{"instance": "inst17", "answer": "NO", "cases": 7, "searched": 7, "nodes": 65486080, "orbits": 95, "rows": 95, "seconds": 35.047531}
+{"instance": "inst19", "answer": "NO", "cases": 7, "searched": 7, "nodes": 62965198, "orbits": 95, "rows": 95, "seconds": 32.273002}
+{"instance": "inst20", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69012692, "orbits": 101, "rows": 101, "seconds": 30.321116}
+{"instance": "inst21", "answer": "NO", "cases": 7, "searched": 7, "nodes": 62006049, "orbits": 95, "rows": 95, "seconds": 24.850315}
+{"instance": "inst18", "answer": "NO", "cases": 9, "searched": 9, "nodes": 277178581, "orbits": 105, "rows": 105, "seconds": 92.185395}
+{"instance": "inst22", "answer": "NO", "cases": 7, "searched": 7, "nodes": 64888952, "orbits": 95, "rows": 95, "seconds": 25.582134}
+{"instance": "inst23", "answer": "NO", "cases": 7, "searched": 7, "nodes": 64944037, "orbits": 95, "rows": 95, "seconds": 26.622566}
+{"instance": "inst24", "answer": "NO", "cases": 7, "searched": 7, "nodes": 65161338, "orbits": 95, "rows": 95, "seconds": 24.471038}
+{"instance": "inst26", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69244616, "orbits": 101, "rows": 101, "seconds": 21.245202}
+{"instance": "inst27", "answer": "NO", "cases": 7, "searched": 7, "nodes": 64887887, "orbits": 95, "rows": 95, "seconds": 28.600918}
+{"instance": "inst28", "answer": "NO", "cases": 7, "searched": 7, "nodes": 78822084, "orbits": 103, "rows": 103, "seconds": 32.94737}
+{"instance": "inst25", "answer": "NO", "cases": 9, "searched": 9, "nodes": 276917834, "orbits": 105, "rows": 105, "seconds": 86.087009}
+{"instance": "inst29", "answer": "NO", "cases": 9, "searched": 9, "nodes": 277672191, "orbits": 105, "rows": 105, "seconds": 98.089849}
+{"instance": "inst30", "answer": "NO", "cases": 9, "searched": 9, "nodes": 278631764, "orbits": 105, "rows": 105, "seconds": 96.268928}
+{"instance": "inst31", "answer": "NO", "cases": 9, "searched": 9, "nodes": 283469191, "orbits": 105, "rows": 105, "seconds": 93.95756}
+{"instance": "inst32", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69435669, "orbits": 95, "rows": 95, "seconds": 28.246829}
+{"instance": "inst33", "answer": "NO", "cases": 7, "searched": 7, "nodes": 67159507, "orbits": 97, "rows": 97, "seconds": 29.389451}
+{"instance": "inst34", "answer": "NO", "cases": 7, "searched": 7, "nodes": 77709943, "orbits": 103, "rows": 103, "seconds": 24.561996}
+{"instance": "inst35", "answer": "NO", "cases": 7, "searched": 7, "nodes": 80097251, "orbits": 103, "rows": 103, "seconds": 22.193995}
+{"instance": "inst36", "answer": "NO", "cases": 7, "searched": 7, "nodes": 66501546, "orbits": 95, "rows": 95, "seconds": 23.862555}
+{"instance": "inst37", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69595222, "orbits": 101, "rows": 101, "seconds": 40.937067}
+{"instance": "inst39", "answer": "NO", "cases": 7, "searched": 7, "nodes": 69804798, "orbits": 101, "rows": 101, "seconds": 36.427642}
+{"instance": "inst40", "answer": "NO", "cases": 7, "searched": 7, "nodes": 71063380, "orbits": 97, "rows": 97, "seconds": 30.033256}
+{"instance": "inst38", "answer": "NO", "cases": 9, "searched": 9, "nodes": 278430437, "orbits": 105, "rows": 105, "seconds": 94.244024}
+{"instance": "inst43", "answer": "NO", "cases": 7, "searched": 7, "nodes": 79082596, "orbits": 103, "rows": 103, "seconds": 31.8891}
+{"instance": "inst41", "answer": "NO", "cases": 9, "searched": 9, "nodes": 283610942, "orbits": 105, "rows": 105, "seconds": 86.06321}
+{"instance": "inst42", "answer": "NO", "cases": 9, "searched": 9, "nodes": 280280178, "orbits": 105, "rows": 105, "seconds": 82.424466}

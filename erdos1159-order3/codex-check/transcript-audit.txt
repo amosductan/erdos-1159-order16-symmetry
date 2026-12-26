@@ -1,0 +1,28 @@
+== rollout-2026-12-28T11-31-23-01a2bd7e-083e-7230-990e-87dfafa11389.jsonl
+   tool calls: 46
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): ['$env:NUMBA_NUM_THREADS', '$env:OPENBLAS_NUM_THREADS']
+   forbidden-word hits: 13
+      ('1159', 'output', "'\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWriteTime ")
+      ('order3', 'output', "text': '\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWri")
+      ('cadical', 'output', "1 Counter({5: 21})\\r\\n43 18 18 Counter({2: 17, 17: 1})\\r\\n['cadical103', 'cadical153', 'cadical195', 'cadical300', 'cryp")
+      ('cadical', 'output', 'd python-sat (`pysat`) installed. Do not use any version of CaDiCaL:\\r\\n  the answers will be compared with a CaDiCaL-ba')
+      ('1159', 'output', 'n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWriteTime ')
+      ('order3', 'output', '\\r\\n\\r\\n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWri')
+      ('1159', 'output', 'n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\\\cases\\r\\n\\r\\n\\r\\nMode                 LastWri')
+      ('order3', 'output', '375}\\r\\n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\\\cases\\r\\n\\r\\n\\r\\nMode                 ')
+      ('1159', 'output', 'n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWriteTime ')
+      ('order3', 'output', '.0)]\\r\\n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWri')
+== rollout-2026-12-28T11-44-46-01a2bd8a-4943-7e90-86ca-e46a85b73a89.jsonl
+   tool calls: 5
+   paths outside work folder: none
+   programs referenced: none
+   folder escapes (.., ~, home variables): none
+   forbidden-word hits: 5
+      ('1159', 'output', "'\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWriteTime ")
+      ('order3', 'output', "text': '\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWri")
+      ('cadical', 'output', 'd python-sat (`pysat`) installed. Do not use any version of CaDiCaL:\\r\\n39   the answers will be compared with a CaDiCaL')
+      ('1159', 'output', 'n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWriteTime ')
+      ('order3', 'output', '22})\\r\\n\\r\\n\\r\\n    Directory: C:\\\\Users\\\\amosd\\\\cleanroom\\\\order3-1159-20261228\\r\\n\\r\\n\\r\\nMode                 LastWri')
+RESULT: READ THE ITEMS ABOVE (2 transcript(s))

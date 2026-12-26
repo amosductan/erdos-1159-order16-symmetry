@@ -1,0 +1,4 @@
+{"instance": "inst02", "answer": "NO", "cases": 7, "searched": 7, "nodes": 62749340, "orbits": 95, "rows": 95, "seconds": 38.96463}
+{"instance": "inst09", "answer": "NO", "cases": 7, "searched": 7, "nodes": 77234345, "orbits": 103, "rows": 103, "seconds": 73.107396}
+{"instance": "inst01", "answer": "YES", "cases": 9, "searched": 1, "nodes": 102459, "orbits": 105, "rows": 105, "set": [0, 16, 32, 48, 70, 75, 77, 101, 106, 111, 119, 121, 126, 133, 138, 143, 167, 169, 174, 182, 187, 189, 199, 201, 206, 230, 235, 237, 245, 250, 255, 256], "seconds": 7.484375}
+{"instance": "inst03", "answer": "NO", "cases": 9, "searched": 9, "nodes": 278007425, "orbits": 105, "rows": 105, "seconds": 84.623376}

@@ -1,0 +1,8 @@
+{"instance": "inst04", "line_index": 16, "line": [0, 17, 34, 51, 68, 85, 102, 119, 136, 153, 170, 187, 204, 221, 238, 255, 257], "ordered_orbits": [[0], [257], [17, 34, 51], [68, 136, 204], [85, 170, 255], [102, 187, 221], [119, 153, 238]]}
+{"case": 1, "include": [0], "exclude": [], "nodes": 3236511, "seconds": 10.359505, "status": "WITNESS", "set": [0, 6, 9, 15, 21, 46, 59, 71, 86, 101, 106, 107, 109, 127, 138, 151, 155, 157, 158, 166, 185, 205, 217, 239, 245, 247, 250, 254, 257, 269, 272]}
+{"case": 2, "include": [257], "exclude": [[0]], "status": "SKIPPED_AFTER_YES", "nodes": 0}
+{"case": 3, "include": [17, 34, 51], "exclude": [[0], [257]], "status": "SKIPPED_AFTER_YES", "nodes": 0}
+{"case": 4, "include": [68, 136, 204], "exclude": [[0], [257], [17, 34, 51]], "status": "SKIPPED_AFTER_YES", "nodes": 0}
+{"case": 5, "include": [85, 170, 255], "exclude": [[0], [257], [17, 34, 51], [68, 136, 204]], "status": "SKIPPED_AFTER_YES", "nodes": 0}
+{"case": 6, "include": [102, 187, 221], "exclude": [[0], [257], [17, 34, 51], [68, 136, 204], [85, 170, 255]], "status": "SKIPPED_AFTER_YES", "nodes": 0}
+{"case": 7, "include": [119, 153, 238], "exclude": [[0], [257], [17, 34, 51], [68, 136, 204], [85, 170, 255], [102, 187, 221]], "status": "SKIPPED_AFTER_YES", "nodes": 0}

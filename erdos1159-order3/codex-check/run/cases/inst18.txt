@@ -1,0 +1,10 @@
+{"instance": "inst18", "line_index": 198, "line": [0, 3, 6, 12, 15, 28, 44, 60, 67, 111, 118, 131, 150, 191, 195, 223, 230], "ordered_orbits": [[0], [12], [111], [195], [230], [3, 67, 131], [6, 118, 150], [15, 191, 223], [28, 44, 60]]}
+{"case": 1, "include": [0], "exclude": [], "nodes": 71381306, "seconds": 31.679017, "status": "EXHAUSTED"}
+{"case": 2, "include": [12], "exclude": [[0]], "nodes": 54786918, "seconds": 19.069901, "status": "EXHAUSTED"}
+{"case": 3, "include": [111], "exclude": [[0], [12]], "nodes": 42524355, "seconds": 10.981804, "status": "EXHAUSTED"}
+{"case": 4, "include": [195], "exclude": [[0], [12], [111]], "nodes": 33731873, "seconds": 8.478705, "status": "EXHAUSTED"}
+{"case": 5, "include": [230], "exclude": [[0], [12], [111], [195]], "nodes": 27153624, "seconds": 7.675057, "status": "EXHAUSTED"}
+{"case": 6, "include": [3, 67, 131], "exclude": [[0], [12], [111], [195], [230]], "nodes": 11914076, "seconds": 3.515839, "status": "EXHAUSTED"}
+{"case": 7, "include": [6, 118, 150], "exclude": [[0], [12], [111], [195], [230], [3, 67, 131]], "nodes": 11900327, "seconds": 3.245935, "status": "EXHAUSTED"}
+{"case": 8, "include": [15, 191, 223], "exclude": [[0], [12], [111], [195], [230], [3, 67, 131], [6, 118, 150]], "nodes": 11896724, "seconds": 2.704738, "status": "EXHAUSTED"}
+{"case": 9, "include": [28, 44, 60], "exclude": [[0], [12], [111], [195], [230], [3, 67, 131], [6, 118, 150], [15, 191, 223]], "nodes": 11889378, "seconds": 2.752176, "status": "EXHAUSTED"}

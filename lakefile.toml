@@ -1,0 +1,6 @@
+name = "erdos1159"
+version = "0.1.0"
+defaultTargets = ["LeanMathLab"]
+
+[[lean_lib]]
+name = "LeanMathLab"
