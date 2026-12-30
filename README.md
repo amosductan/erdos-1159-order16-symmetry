@@ -2,6 +2,8 @@
 
 *Draft of 25 December 2026. Computational result with machine-checked certificates. Not reviewed by a mathematician.*
 
+Archived copy (Zenodo): https://doi.org/10.5281/zenodo.25739067
+
 ## Summary
 
 Erdős asked whether there is a constant C such that every finite projective plane has a set of points meeting every
