@@ -27,7 +27,8 @@ was not to be used.
 ## What ran
 1. Codex wrote `codex/decide.py`, `codex/check_yes.py`, `codex/selftest.py` and `codex/METHOD.md`, and tried four
    instances itself (`codex/results_codex_own_tests.jsonl`).
-2. We then ran `decide.py`, unchanged (SHA-256 starts `53da35f65b39940d`), on all 43 in a separate folder through
+2. We then ran `decide.py`, unchanged (SHA-256 starts `5323b33d100ad774` as stored in this repository; our working copy
+   starts `53da35f65b39940d` because its last line ends in a Windows line break, one extra byte, with no other difference), on all 43 in a separate folder through
    `run/runner.py`, which enforces 4 GiB of memory and a time limit per instance and passes the program only the file
    name. 3 at a time, 12:03 to 12:15 PM ET. Peak memory 123 MiB; the slowest instance took 127 seconds. The four
    instances Codex had tried gave the same answers and the same step counts to the digit.
